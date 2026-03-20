@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Career Advice That Cost America $10.8 Billion — Trades Shortage 2026</title>
+<meta name="description" content="The school counsellor who told you to go to university instead of a trade wasn't malicious. They were working from advice thirty years out of date. And a generation is living inside the consequences.">
+<meta name="keywords" content="skilled trades shortage 2026, trades vs university, plumber shortage, electrician shortage, workforce crisis America, trades career advice, BuildSubmarines, submarine skilled workers, trades pipeline, skilled labor crisis, trades career 2026, wrong career advice">
+<meta property="og:title" content="The Career Advice That Cost America $10.8 Billion a Year">
+<meta property="og:description" content="An entire generation was guided away from careers that now out-earn the average college graduate. The counsellors weren't villains. They were working from the wrong map.">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --void: #070707;
+    --surface: #0f0f0f;
+    --wire: #1c1c1c;
+    --wire2: #272727;
+    --acid: #d4f000;
+    --amber: #e8820c;
+    --rust: #c0440a;
+    --bone: #e4dcd0;
+    --mid: #505050;
+    --soft: #888;
+    --white: #f4f4ef;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--void);
+    font-family: 'Libre Baskerville', serif;
+    color: var(--bone);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  body::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 100;
+  }
+
+  /* ── HERO ─────────────────────────────────── */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 0 48px 64px;
+    position: relative;
+    overflow: hidden;
+    animation: fadeIn 1.2s ease forwards;
+  }
+
+  @media (max-width: 600px) { .hero { padding: 0 24px 48px; } }
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 70% 50% at 0% 100%, rgba(192,68,10,0.10) 0%, transparent 55%),
+      radial-gradient(ellipse 50% 40% at 100% 0%, rgba(212,240,0,0.03) 0%, transparent 50%),
+      var(--void);
+    z-index: 0;
+  }
+
+  .hero-watermark {
+    position: absolute;
+    bottom: -40px;
+    right: -30px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(200px, 32vw, 400px);
+    line-height: 1;
+    color: rgba(255,255,255,0.015);
+    letter-spacing: -0.02em;
+    user-select: none;
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 900px;
+  }
+
+  .hero-eyebrow {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--rust);
+    margin-bottom: 28px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .hero-eyebrow::before {
+    content: '';
+    display: block;
+    width: 32px;
+    height: 1px;
+    background: var(--rust);
+  }
+
+  .hero-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(58px, 10vw, 128px);
+    line-height: 0.9;
+    color: var(--white);
+    letter-spacing: 0.01em;
+    margin-bottom: 32px;
+  }
+
+  .hero-title .amber { color: var(--amber); }
+  .hero-title .rust  { color: var(--rust);  }
+  .hero-title .acid  { color: var(--acid);  }
+
+  .hero-deck {
+    font-family: 'Libre Baskerville', serif;
+    font-size: clamp(15px, 2vw, 19px);
+    line-height: 1.7;
+    color: var(--soft);
+    max-width: 600px;
+    margin-bottom: 48px;
+  }
+
+  .hero-deck strong { color: var(--bone); }
+
+  .scroll-hint {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--mid);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .scroll-hint::after {
+    content: '';
+    display: block;
+    width: 1px;
+    height: 40px;
+    background: linear-gradient(to bottom, var(--mid), transparent);
+    animation: pulse 2s ease infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 0.4; }
+    50%       { opacity: 1;   }
+  }
+
+  /* ── CONTENT ──────────────────────────────── */
+  .content {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 80px 48px 120px;
+  }
+
+  @media (max-width: 600px) { .content { padding: 64px 24px 96px; } }
+
+  /* ── FACEBOOK CARD ────────────────────────── */
+  .fb-card {
+    background: var(--surface);
+    border: 1px solid var(--wire2);
+    margin-bottom: 64px;
+    opacity: 0;
+    transform: translateY(32px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+
+  .fb-card.visible { opacity: 1; transform: translateY(0); }
+
+  .fb-bar {
+    background: #0a0a0a;
+    border-bottom: 1px solid var(--wire);
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .fb-avatar {
+    width: 40px;
+    height: 40px;
+    background: var(--amber);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    color: var(--void);
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-align: center;
+    line-height: 1.3;
+  }
+
+  .fb-name {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    color: var(--white);
+  }
+
+  .fb-handle {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: var(--mid);
+    margin-top: 3px;
+  }
+
+  .fb-body { padding: 28px 28px 6px; }
+
+  .hook {
+    font-family: 'Libre Baskerville', serif;
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.5;
+    color: var(--white);
+    margin-bottom: 24px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--wire2);
+  }
+
+  .hook em { font-style: italic; color: var(--amber); }
+
+  .p {
+    font-family: 'Libre Baskerville', serif;
+    font-size: 14px;
+    line-height: 1.85;
+    color: #b8b0a4;
+    margin-bottom: 18px;
+  }
+
+  .p strong { color: var(--white); font-weight: 700; }
+
+  .stat-block {
+    background: rgba(232,130,12,0.05);
+    border-left: 3px solid var(--amber);
+    padding: 18px 22px;
+    margin: 24px 0;
+  }
+
+  .stat-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 54px;
+    line-height: 1;
+    color: var(--amber);
+    letter-spacing: 0.02em;
+  }
+
+  .stat-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: #666;
+    margin-top: 6px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    line-height: 1.5;
+  }
+
+  .mirror {
+    font-family: 'Libre Baskerville', serif;
+    font-size: 16px;
+    font-style: italic;
+    color: var(--acid);
+    line-height: 1.7;
+    padding: 20px 0;
+    margin: 8px 0;
+    border-top: 1px solid var(--wire2);
+    border-bottom: 1px solid var(--wire2);
+  }
+
+  .cta {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    color: var(--soft);
+    padding: 20px 0 8px;
+    line-height: 1.7;
+  }
+
+  .cta a { color: #5b9bd5; text-decoration: none; }
+
+  .hashtags {
+    padding: 10px 28px 24px;
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: #5b9bd5;
+    line-height: 2;
+  }
+
+  .reactions {
+    padding: 13px 28px 17px;
+    border-top: 1px solid var(--wire2);
+    display: flex;
+    gap: 24px;
+  }
+
+  .reaction {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--mid);
+    cursor: pointer;
+    transition: color 0.2s;
+  }
+
+  .reaction:hover { color: var(--soft); }
+
+  /* ── FOOTER ───────────────────────────────── */
+  .page-footer {
+    border-top: 1px solid var(--wire2);
+    padding: 32px 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  @media (max-width: 600px) { .page-footer { padding: 28px 24px; } }
+
+  .footer-tag {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: var(--mid);
+    font-style: italic;
+    letter-spacing: 0.05em;
+  }
+
+  .footer-rule {
+    width: 24px;
+    height: 2px;
+    background: var(--rust);
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+  }
+
+  /* IMAGE PROMPT — DO NOT PUBLISH
+     A long empty school corridor, lockers lining both sides, one door ajar at the far end
+     with warm amber light spilling through the gap. Atmospheric, desaturated, heavy filmic grain.
+     No people. A single backpack abandoned on the floor mid-corridor.
+     Shot ratio: 1:1 square. Crop safe zone: no important content within 15% of bottom-right corner. */
+</style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-watermark">LOST</div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">Workforce Crisis &nbsp;·&nbsp; The Cost of the Wrong Map</div>
+      <h1 class="hero-title">
+        They Gave<br>
+        You The<br>
+        <span class="amber">Wrong</span><br>
+        <span class="rust">Map.</span>
+      </h1>
+      <p class="hero-deck">
+        The school counsellor who steered you toward university and away from the trades
+        wasn't lying. <strong>They were working from advice that was already thirty years out of date.</strong>
+        And an entire generation is living inside the consequences.
+      </p>
+      <div class="scroll-hint">Read on</div>
+    </div>
+  </section>
+
+  <!-- CONTENT -->
+  <main class="content">
+
+    <div class="fb-card" id="post">
+      <div class="fb-bar">
+        <div class="fb-avatar">trades<br>truth</div>
+        <div>
+          <div class="fb-name">Trades Career &amp; Workforce Development</div>
+          <div class="fb-handle">tradescareers2026 &nbsp;·&nbsp; Just now</div>
+        </div>
+      </div>
+
+      <div class="fb-body">
+
+        <div class="hook">
+          The school counsellor who told you to think about university instead of a trade was not malicious.<br>
+          <em>They were working from advice that was already thirty years out of date.</em>
+        </div>
+
+        <p class="p">The American Welding Society projects a shortage of 400,000 welders this year. The US is expected to be 550,000 short of plumbers by 2027. For every skilled tradesperson who retires, only 0.6 new workers enter the pipeline.</p>
+
+        <p class="p">These numbers are not abstract. In Houston, a 300-home subdivision was postponed because developers could not find enough electricians. A solar farm in Arizona cost its developers $2 million in penalties — not because of bad engineering, not because of weather, but because the qualified workers were not there.</p>
+
+        <div class="stat-block">
+          <div class="stat-num">$10.8B</div>
+          <div class="stat-label">Estimated annual cost of the skilled trades shortage<br>in project delays alone — and rising</div>
+        </div>
+
+        <p class="p">The counsellors who pointed a generation away from trades were not villains. They were operating on an inherited assumption — that prestige and value were the same thing — that stopped being true at least twenty years before it stopped being repeated.</p>
+
+        <div class="mirror">
+          An entire generation was guided away from a career path that now out-earns the average college graduate. Without the debt. Without the four years. Without the approval of someone working from the wrong map.
+        </div>
+
+        <p class="p">The training infrastructure exists. The apprenticeship programmes are funded. The demand is more acute than at any point in living memory.</p>
+
+        <p class="p">What is still missing is the cultural permission for the people who could fill these roles to believe — without qualification or apology — that this path was made for them.</p>
+
+        <div class="cta">
+          The roles are open. The story is the gap. <a href="https://buildsubmarines.com" target="_blank">@BuildSubmarines</a> is one of the organisations trying to close it.
+        </div>
+
+      </div>
+
+      <div class="hashtags">
+        #SkilledTradesShortage &nbsp;#PlumberShortage &nbsp;#ElectricianShortage &nbsp;#WorkforceDevelopment &nbsp;#TradesVsCollege &nbsp;#WrongMap &nbsp;#BuildSubmarines &nbsp;#SkillsGap2026 &nbsp;#TradesCareer &nbsp;#SubmarineWorkforce &nbsp;#AmericanInfrastructure &nbsp;#TradesNotDegrees
+      </div>
+
+      <div class="reactions">
+        <span class="reaction">👍 Like</span>
+        <span class="reaction">💬 Comment</span>
+        <span class="reaction">↗ Share</span>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="page-footer">
+    <div class="footer-rule"></div>
+    <div class="footer-tag">We study why people change their minds. Behavioural science applied to content.</div>
+  </footer>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.05 });
+
+  document.querySelectorAll('.fb-card').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
